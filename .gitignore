@@ -7,3 +7,19 @@ dependency-reduced-pom.xml
 pom.xml.versionsBackup
 node/
 node_modules/
+
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local del workspace de Eclipse / Bonita Studio
+.metadata/
+
+# Configuración local de VS Code
+.vscode/
